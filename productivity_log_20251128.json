@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2025-11-28T12:31:54.956922",
+    "date": "2025-11-28",
+    "start_time": "12:31:49.953769",
+    "end_time": "12:31:54.956922",
+    "duration_minutes": 0.08,
+    "application": "WindowsTerminal.exe",
+    "window_title": "Windows PowerShell",
+    "status": "Active",
+    "mouse_clicks": 3,
+    "mouse_scrolls": 0,
+    "mouse_distance": 6107.34,
+    "keyboard_presses": 0,
+    "unique_keys": 0
+  },
+  {
+    "timestamp": "2025-11-28T12:31:59.972807",
+    "date": "2025-11-28",
+    "start_time": "12:31:54.970255",
+    "end_time": "12:31:59.972807",
+    "duration_minutes": 0.08,
+    "application": "Code.exe",
+    "window_title": "combined_productivity_mouse_tracker.py - Visual Studio Code",
+    "status": "Active",
+    "mouse_clicks": 3,
+    "mouse_scrolls": 0,
+    "mouse_distance": 6648.51,
+    "keyboard_presses": 0,
+    "unique_keys": 0
+  },
+  {
+    "timestamp": "2025-11-28T12:32:09.977557",
+    "date": "2025-11-28",
+    "start_time": "12:31:59.976483",
+    "end_time": "12:32:09.977557",
+    "duration_minutes": 0.17,
+    "application": "msedge.exe",
+    "window_title": "CI-UPDATES.xlsx and 2 more pages - Work - Microsoft\u200b Edge",
+    "status": "Active",
+    "mouse_clicks": 8,
+    "mouse_scrolls": 0,
+    "mouse_distance": 8452.5,
+    "keyboard_presses": 1,
+    "unique_keys": 1
+  },
+  {
+    "timestamp": "2025-11-28T12:32:10.394557",
+    "date": "2025-11-28",
+    "start_time": "12:32:09.980364",
+    "end_time": "12:32:10.394557",
+    "duration_minutes": 0.01,
+    "application": "WindowsTerminal.exe",
+    "window_title": "Windows PowerShell",
+    "status": "Active",
+    "mouse_clicks": 0,
+    "mouse_scrolls": 0,
+    "mouse_distance": 5.0,
+    "keyboard_presses": 1,
+    "unique_keys": 1
+  }
+]
